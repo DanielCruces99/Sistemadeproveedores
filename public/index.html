@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SweetAlert2  -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <link rel="stylesheet" href="estilos.css">
+    <title>Gestión de Proveedores</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Sistema tienda Electrónica</h1>
+        <p>Gestión de proveedores</p>
+        <style>
+  .campo {
+    display: block;       /* Hace que cada input quede en una línea */
+    width: 100%;          /* Opcional: que cada input tome el ancho disponible */
+    margin-bottom: 12px;  /* Espacio entre inputs */
+    padding: 8px;         /* Mejora visual */
+    box-sizing: border-box;
+  }
+</style>
+        
+    </header>
+
+    <!-- FORMULARIO -->
+    <section class="form-container">
+        <form id="item-form" class="form-card">
+
+            <div class="form-grid">
+                
+
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    
+                    <input type="text" id="nombre" class="campo"placeholder="Ingrese nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="RUC">RUC</label>
+                    <input type="text" id="RUC" class="campo" placeholder="Ingrese RUC">
+                </div>
+
+                <div class="form-group">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" class="campo"placeholder="Ingrese dirección">
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" class="campo" placeholder="ejemplo@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="text" id="telefono" class="campo" placeholder="Ingrese teléfono">
+                </div>
+
+            </div>
+
+            <button id="btn-guardar" class="btn-primary" type="submit">
+                Guardar proveedor
+            </button>
+
+        </form>
+    </section>
+
+    <!-- TABLA SIN ACCIONES -->
+    <section class="table-container">
+        <table id="proveedores-tabla">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>RUC</th>
+                    <th>Dirección</th>
+                    <th>Correo</th>
+                    <th>Teléfono</th>
+                    <th>Modificar</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
